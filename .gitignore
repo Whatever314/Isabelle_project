@@ -1,0 +1,6 @@
+.bloop
+.gradle
+.metals
+**/.vscode
+*.code-workspace
+gradle.properties
