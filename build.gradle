@@ -1,0 +1,63 @@
+plugins {
+  id 'scala'
+}
+
+repositories {
+  mavenCentral()
+}
+
+def isabelleHome = findProperty('isabelle_home').toString()
+
+dependencies {
+  implementation 'org.scala-lang:scala3-library_3:3.3.0'
+  compileOnly files(
+    '${isabelleHome}/contrib/flatlaf-3.5.4-1/lib/flatlaf-3.5.4-no-natives.jar',
+    '${isabelleHome}/contrib/javamail-20250122/lib/jakarta.mail-api-2.1.3.jar',
+    '${isabelleHome}/contrib/javamail-20250122/lib/jakarta.activation-api-2.1.3.jar',
+    '${isabelleHome}/contrib/javamail-20250122/lib/angus-mail-2.0.3.jar',
+    '${isabelleHome}/contrib/javamail-20250122/lib/angus-activation-2.0.2.jar',
+    '${isabelleHome}/contrib/jfreechart-1.5.3/lib/iText-2.1.5.jar',
+    '${isabelleHome}/contrib/jfreechart-1.5.3/lib/jfreechart-1.5.3.jar',
+    '${isabelleHome}/contrib/jortho-1.0-2/jortho.jar',
+    '${isabelleHome}/contrib/jsoup-1.18.3/lib/jsoup-1.18.3.jar',
+    '${isabelleHome}/contrib/kodkodi-1.5.7/jar/antlr-runtime-3.1.1.jar',
+    '${isabelleHome}/contrib/kodkodi-1.5.7/jar/kodkod-1.5.jar',
+    '${isabelleHome}/contrib/kodkodi-1.5.7/jar/kodkodi-1.5.7.jar',
+    '${isabelleHome}/contrib/kodkodi-1.5.7/jar/sat4j-2.3.jar',
+    '${isabelleHome}/contrib/postgresql-42.7.5/lib/postgresql-42.7.5.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala-library-2.13.14.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala3-library_3-3.3.4.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala-asm-9.6.0-scala-1.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/compiler-interface-1.9.6.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala3-interfaces-3.3.4.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala3-compiler_3-3.3.4.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/tasty-core_3-3.3.4.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala3-staging_3-3.3.4.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala3-tasty-inspector_3-3.3.4.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/jline-reader-3.25.1.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/jline-terminal-3.25.1.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/jline-terminal-jna-3.25.1.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/jna-5.14.0.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala-parallel-collections_3-1.0.4.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala-parser-combinators_3-2.4.0.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala-swing_3-3.0.0.jar',
+    '${isabelleHome}/contrib/scala-3.3.4/lib/scala-xml_3-2.3.0.jar',
+    '${isabelleHome}/contrib/solr-9.7.0-1/lib/solr-solrj-9.7.0.jar',
+    '${isabelleHome}/contrib/solr-9.7.0-1/lib/solr-api-9.7.0.jar',
+    '${isabelleHome}/contrib/solr-9.7.0-1/lib/solr-core-9.7.0.jar',
+    '${isabelleHome}/contrib/sqlite-3.48.0.0/lib/sqlite-jdbc-3.48.0.0.jar',
+    '${isabelleHome}/contrib/sqlite-3.48.0.0/lib/slf4j-api-2.0.16.jar',
+    '${isabelleHome}/contrib/sqlite-3.48.0.0/lib/slf4j-nop-2.0.16.jar',
+    '${isabelleHome}/contrib/xz-java-1.10/lib/xz-1.10.jar',
+    '${isabelleHome}/contrib/zstd-jni-1.5.6-8/zstd-jni-1.5.6-8.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/Code2HTML.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/CommonControls.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/Console.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/ErrorList.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/Highlight.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/Navigator.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/QuickNotepad.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/SideKick.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/jsr305-3.0.2.jar',
+    '${isabelleHome}/contrib/jedit-20250215/jedit5.7.0-patched/jars/kappalayout.jar')
+}
